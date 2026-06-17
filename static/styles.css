@@ -1,24 +1,130 @@
-body{
-    background-color: rgb(128, 128, 216);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
     font-family: Arial, sans-serif;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
-button{
-    background-color: #4CAF50;
+
+/* HEADER */
+header {
+    background-color: #16213e;
     color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-}
-button:hover {
-    background-color: #45a049;
-}
-footer{
-    background-color: #f1f1f1;
     text-align: center;
-    padding: 10px;
+    padding: 30px 20px;
+    border-bottom: 3px solid #0f3460;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+    color: #a0aec0;
+}
+
+/* MAIN */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px 80px;
+}
+
+/* CARD */
+.card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 36px 40px;
+    width: 100%;
+    max-width: 460px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #2d3748;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #2d3748;
+    background-color: #f7fafc;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4299e1;
+    background-color: white;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2b6cb0;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #2c5282;
+}
+
+/* TIP BOX */
+.info {
+    margin-top: 20px;
+    background-color: #ebf8ff;
+    border-left: 4px solid #4299e1;
+    padding: 12px 16px;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 460px;
+    font-size: 13px;
+    color: #2c5282;
+}
+
+/* FOOTER */
+footer {
+    background-color: #16213e;
+    color: #a0aec0;
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
     position: fixed;
-    left: 0;
     bottom: 0;
+    left: 0;
     width: 100%;
 }

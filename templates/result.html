@@ -1,18 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Prediction Result</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="{{ url_for('static', path='/result_styles.css') }}" rel="stylesheet">
+    <title>Prediction Result</title>
 </head>
 <body>
 
-    <h1 align="center">Prediction Result</h1>
+    <header>
+        <h1>🚢 Titanic Survival Predictor</h1>
+    </header>
 
-    <h2>{{ result }}</h2>
+    <main>
+        <div class="card">
 
-    <a href="/template">
-        <button>Try Another Prediction</button>
-    </a>
+            <p class="label">Prediction Result</p>
+
+            {% if "survived ✅" in result %}
+                <div class="result survived">
+                    <div class="icon">✅</div>
+                    <h2>You would have survived!</h2>
+                    <p>Based on the details you entered, the model predicts survival.</p>
+                </div>
+            {% else %}
+                <div class="result not-survived">
+                    <div class="icon">❌</div>
+                    <h2>You would not have survived.</h2>
+                    <p>Based on the details you entered, the model predicts no survival.</p>
+                </div>
+            {% endif %}
+
+            <p class="note">
+                This prediction is based on a Logistic Regression model trained on the Titanic dataset.
+                Accuracy is approximately 80%.
+            </p>
+
+            <a href="/template">
+                <button>Try Another Prediction</button>
+            </a>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with FastAPI & Machine Learning | Logistic Regression on Titanic Dataset</p>
+    </footer>
 
 </body>
 </html>
